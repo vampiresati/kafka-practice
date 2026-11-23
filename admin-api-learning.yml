@@ -1,0 +1,9 @@
+docker exec -it  kafka-live-lab_tools_1 kafka-topics --bootstrap-server broker-1:9092 --list
+docker exec -it  kafka-live-lab_tools_1 kafka-topics --bootstrap-server broker-1:9092 --create --topic people --partitions 2 --replication-factor 2
+docker exec -it  kafka-live-lab_tools_1 kafka-topics --bootstrap-server broker-1:9092 --describe --topic people
+docker exec -it  kafka-live-lab_tools_1 kafka-topics --bootstrap-server broker-1:9092 --delete --topic people
+
+
+
+
+
