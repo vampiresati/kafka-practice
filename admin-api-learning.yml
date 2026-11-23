@@ -7,7 +7,8 @@ docker exec -it  kafka-live-lab_tools_1 kafka-topics --create --bootstrap-server
 docker exec -it  kafka-live-lab_tools_1 kafka-configs --bootstrap-server broker-1:9092 --alter --entity-type topics --entity-name experiments --add-config retention.ms=500000
 docker exec -it  kafka-live-lab_tools_1 kafka-topics --create --bootstrap-server broker-1:9092 --topic experiments.latest --config cleanup.policy=compact
 
-
+docker exec -it  kafka-live-lab_tools_1 kafka-configs --bootstrap-server broker-1:9092 --describe --all --topic experiments
+docker exec -it  kafka-live-lab_tools_1 kafka-configs --bootstrap-server broker-1:9092 --describe --all --topic experiments.latest
 
 
 
