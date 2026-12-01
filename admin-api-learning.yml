@@ -13,4 +13,5 @@ docker exec -it  kafka-live-lab_tools_1 kafka-configs --bootstrap-server broker-
 
 
 
+docker exec -it  kafka-live-lab_tools_1 kafka-topics --bootstrap-server broker-1:9092 --create --topic greetings-event --partitions 3 --replication-factor 3
 
